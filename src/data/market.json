@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "indices": [
     {
       "name": "道瓊",
       "symbol": "^DJI",
-      "close": 50735.17,
-      "change": -3.63,
-      "pct": -0.01
+      "close": 49148.59,
+      "change": -1586.58,
+      "pct": -3.13
     },
     {
       "name": "那斯達克100",
       "symbol": "^NDX",
-      "close": 26852.44,
-      "change": 161.06,
-      "pct": 0.6
+      "close": 25980.12,
+      "change": -872.32,
+      "pct": -3.25
     },
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "close": 7258.07,
-      "change": 0.99,
-      "pct": 0.01
+      "close": 7046.57,
+      "change": -211.5,
+      "pct": -2.91
     }
   ]
 }
